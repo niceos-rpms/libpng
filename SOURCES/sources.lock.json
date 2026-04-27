@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "libpng-1.6.53.tar.xz",
+      "gost12": "c567395a2b05ea47e56f09bc5c6e164590fc4ded835e03ffdf10c920af4708c7",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libpng-1.6.53.tar.xz",
+      "remote_url": "https://downloads.sourceforge.net/libpng/libpng-1.6.53.tar.xz",
+      "sha256": "1d3fb8ccc2932d04aa3663e22ef5ef490244370f4e568d7850165068778d98d4",
+      "size": 1063432,
+      "token": "https://downloads.sourceforge.net/libpng/libpng-1.6.53.tar.xz",
+      "wanted": "libpng-1.6.53.tar.xz"
+    },
+    {
+      "dst_name": "libpng-1.6.53-apng.patch.gz",
+      "gost12": "6dbe752892429e3546234c07b84ed549711d0063cc95d9a2fe13364589b064d9",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "libpng-1.6.53-apng.patch.gz",
+      "remote_url": "https://downloads.sourceforge.net/sourceforge/libpng-apng/libpng-1.6.53-apng.patch.gz",
+      "sha256": "452a1a290bd0cf18737fad0057dc17b7fdf10a73eda2d6d4f31ba04fda25ef2c",
+      "size": 10692,
+      "token": "https://downloads.sourceforge.net/sourceforge/libpng-apng/libpng-1.6.53-apng.patch.gz",
+      "wanted": "libpng-1.6.53-apng.patch.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libpng",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.6.53-1",
+    "name": "libpng",
+    "release": "1",
+    "version": "1.6.53"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libpng.spec",
+    "gost12": "ce17ea76bf22fcf7feb81b289c31306032734b91f9b65b5a4c83722affd0c570",
+    "preprocessed_sha256": "81a30e8a59b48be2778470a72be191c06c9b74686d8f3c906f042fea96fb87c2",
+    "sha256": "3c213215e50532d01156a651c641d5a02d3191db6dc56633aadea0cdfbe23cc1"
+  }
+}

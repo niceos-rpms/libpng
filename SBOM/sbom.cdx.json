@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.libpng.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Libpng"
+          }
+        }
+      ],
+      "name": "libpng",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libpng"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.6.53-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3c213215e50532d01156a651c641d5a02d3191db6dc56633aadea0cdfbe23cc1"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b4f2e52d7ab55a154c809f15d1ff67396d9f6868ae7f56ff11b2309e9961eab0"
+        }
+      ],
+      "purl": "pkg:rpm/libpng@1.6.53-1",
+      "type": "library",
+      "version": "1.6.53-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1d3fb8ccc2932d04aa3663e22ef5ef490244370f4e568d7850165068778d98d4"
+        }
+      ],
+      "name": "libpng-1.6.53.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://downloads.sourceforge.net/libpng/libpng-1.6.53.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libpng-1.6.53.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "452a1a290bd0cf18737fad0057dc17b7fdf10a73eda2d6d4f31ba04fda25ef2c"
+        }
+      ],
+      "name": "libpng-1.6.53-apng.patch.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://downloads.sourceforge.net/sourceforge/libpng-apng/libpng-1.6.53-apng.patch.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libpng-1.6.53-apng.patch.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.libpng.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Libpng"
+          }
+        }
+      ],
+      "name": "libpng",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libpng"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.6.53-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3c213215e50532d01156a651c641d5a02d3191db6dc56633aadea0cdfbe23cc1"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b4f2e52d7ab55a154c809f15d1ff67396d9f6868ae7f56ff11b2309e9961eab0"
+        }
+      ],
+      "purl": "pkg:rpm/libpng@1.6.53-1",
+      "type": "library",
+      "version": "1.6.53-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
