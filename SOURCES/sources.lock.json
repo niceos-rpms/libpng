@@ -47,8 +47,8 @@
   },
   "spec": {
     "file": "libpng.spec",
-    "gost12": "ce17ea76bf22fcf7feb81b289c31306032734b91f9b65b5a4c83722affd0c570",
-    "preprocessed_sha256": "81a30e8a59b48be2778470a72be191c06c9b74686d8f3c906f042fea96fb87c2",
-    "sha256": "3c213215e50532d01156a651c641d5a02d3191db6dc56633aadea0cdfbe23cc1"
+    "gost12": "bb3c740e8942d9818410d9958a6a5c58b61347bc06bcb0c66a55f47378ace0b1",
+    "preprocessed_sha256": "2be36f90170f9b2cf20987231bc1c2deaf12cb64540bdc0b80d3ff30559e1df8",
+    "sha256": "f2d6a0033cc84aae4eb26ddffcbe22b02d4ab2f379426c2dc609a8c96279e4ed"
   }
 }

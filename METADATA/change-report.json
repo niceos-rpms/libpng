@@ -1,5 +1,10 @@
 {
-  "actions": [],
+  "actions": [
+    "source_added:libpng-1.6.53.tar.xz",
+    "source_added:libpng-1.6.53-apng.patch.gz",
+    "lock_written",
+    "metadata_written"
+  ],
   "diff": {
     "package": "libpng",
     "package_fields": {
@@ -43,10 +48,10 @@
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": false,
-      "dst_sha256": "3c213215e50532d01156a651c641d5a02d3191db6dc56633aadea0cdfbe23cc1",
+      "changed_vs_lock": true,
+      "dst_sha256": "f2d6a0033cc84aae4eb26ddffcbe22b02d4ab2f379426c2dc609a8c96279e4ed",
       "exists_in_core": true,
-      "new_sha256": "3c213215e50532d01156a651c641d5a02d3191db6dc56633aadea0cdfbe23cc1",
+      "new_sha256": "f2d6a0033cc84aae4eb26ddffcbe22b02d4ab2f379426c2dc609a8c96279e4ed",
       "old_lock_sha256": "3c213215e50532d01156a651c641d5a02d3191db6dc56633aadea0cdfbe23cc1"
     },
     "spec_file": "libpng.spec",
@@ -60,5 +65,5 @@
   },
   "mode": "update",
   "package": "libpng",
-  "run_id": "20260427T175349Z"
+  "run_id": "20260429T173416Z"
 }

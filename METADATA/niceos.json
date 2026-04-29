@@ -1,6 +1,11 @@
 {
   "cpe_candidates": [
     {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:pnggroup:libpng:*:*:*:*:*:*:*:*",
+      "reason": "github pnggroup/libpng"
+    },
+    {
       "confidence": 0.15,
       "cpe": "cpe:2.3:a:libpng:libpng:*:*:*:*:*:*:*:*",
       "reason": "fallback package name"
@@ -31,13 +36,13 @@
     }
   },
   "last_diff_summary": {
-    "has_changes": false,
+    "has_changes": true,
     "sources_added": 0,
     "sources_changed_same_name": 0,
     "sources_removed": 0,
-    "spec_changed": false
+    "spec_changed": true
   },
-  "lock_sha256": "b4f2e52d7ab55a154c809f15d1ff67396d9f6868ae7f56ff11b2309e9961eab0",
+  "lock_sha256": "bc481065de806a33b74558ade1da881539b2461ca35fced6790e977ae6067d36",
   "metadata_format": 2,
   "package_dir": "libpng",
   "package_dir_policy": "spec-basename",
@@ -90,22 +95,24 @@
   "spec": {
     "epoch": null,
     "evr": "1.6.53-1",
-    "gost12": "ce17ea76bf22fcf7feb81b289c31306032734b91f9b65b5a4c83722affd0c570",
+    "gost12": "bb3c740e8942d9818410d9958a6a5c58b61347bc06bcb0c66a55f47378ace0b1",
     "license": "Libpng",
     "name_tag": "libpng",
-    "preprocessed_sha256": "81a30e8a59b48be2778470a72be191c06c9b74686d8f3c906f042fea96fb87c2",
+    "preprocessed_sha256": "2be36f90170f9b2cf20987231bc1c2deaf12cb64540bdc0b80d3ff30559e1df8",
     "release": "1",
-    "sha256": "3c213215e50532d01156a651c641d5a02d3191db6dc56633aadea0cdfbe23cc1",
+    "sha256": "f2d6a0033cc84aae4eb26ddffcbe22b02d4ab2f379426c2dc609a8c96279e4ed",
     "summary": "Library for working with PNG images",
-    "url": "http://www.libpng.org/",
+    "url": "https://github.com/pnggroup/libpng",
     "version": "1.6.53"
   },
   "upstream_hints": {
-    "github": [],
+    "github": [
+      "pnggroup/libpng"
+    ],
     "gitlab": [],
     "hosts": [
       "downloads.sourceforge.net",
-      "www.libpng.org"
+      "github.com"
     ]
   }
 }

@@ -5,7 +5,7 @@
       "externalReferences": [
         {
           "type": "website",
-          "url": "http://www.libpng.org/"
+          "url": "https://github.com/pnggroup/libpng"
         }
       ],
       "licenses": [
@@ -27,11 +27,11 @@
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "3c213215e50532d01156a651c641d5a02d3191db6dc56633aadea0cdfbe23cc1"
+          "value": "f2d6a0033cc84aae4eb26ddffcbe22b02d4ab2f379426c2dc609a8c96279e4ed"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "b4f2e52d7ab55a154c809f15d1ff67396d9f6868ae7f56ff11b2309e9961eab0"
+          "value": "bc481065de806a33b74558ade1da881539b2461ca35fced6790e977ae6067d36"
         }
       ],
       "purl": "pkg:rpm/libpng@1.6.53-1",
@@ -100,7 +100,7 @@
       "externalReferences": [
         {
           "type": "website",
-          "url": "http://www.libpng.org/"
+          "url": "https://github.com/pnggroup/libpng"
         }
       ],
       "licenses": [
@@ -122,11 +122,11 @@
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "3c213215e50532d01156a651c641d5a02d3191db6dc56633aadea0cdfbe23cc1"
+          "value": "f2d6a0033cc84aae4eb26ddffcbe22b02d4ab2f379426c2dc609a8c96279e4ed"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "b4f2e52d7ab55a154c809f15d1ff67396d9f6868ae7f56ff11b2309e9961eab0"
+          "value": "bc481065de806a33b74558ade1da881539b2461ca35fced6790e977ae6067d36"
         }
       ],
       "purl": "pkg:rpm/libpng@1.6.53-1",
