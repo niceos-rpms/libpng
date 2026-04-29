@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "1.6.53-1"
+          "value": "1.6.58-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "f2d6a0033cc84aae4eb26ddffcbe22b02d4ab2f379426c2dc609a8c96279e4ed"
+          "value": "87c8da0bf4010e10b6c5331ff8d5421d84d3b72754905876e4e387596dcfebc2"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "bc481065de806a33b74558ade1da881539b2461ca35fced6790e977ae6067d36"
+          "value": "3ae60e7d40dfd71c58d7c4b136b4b5faa7cad82ce9c47bd87466dd3a2e487e40"
         }
       ],
-      "purl": "pkg:rpm/libpng@1.6.53-1",
+      "purl": "pkg:rpm/libpng@1.6.58-1",
       "type": "library",
-      "version": "1.6.53-1"
+      "version": "1.6.58-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "1d3fb8ccc2932d04aa3663e22ef5ef490244370f4e568d7850165068778d98d4"
+          "content": "28eb403f51f0f7405249132cecfe82ea5c0ef97f1b32c5a65828814ae0d34775"
         }
       ],
-      "name": "libpng-1.6.53.tar.xz",
+      "name": "libpng-1.6.58.tar.xz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://downloads.sourceforge.net/libpng/libpng-1.6.53.tar.xz"
+          "value": "https://downloads.sourceforge.net/libpng/libpng-1.6.58.tar.xz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "libpng-1.6.53.tar.xz"
+          "value": "libpng-1.6.58.tar.xz"
         }
       ],
       "type": "file"
@@ -70,10 +70,10 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "452a1a290bd0cf18737fad0057dc17b7fdf10a73eda2d6d4f31ba04fda25ef2c"
+          "content": "eee7dea22ed502868017971c86c63c4ed1e6085de0baebfdcc3d3322f00f3eb0"
         }
       ],
-      "name": "libpng-1.6.53-apng.patch.gz",
+      "name": "libpng-1.6.58-apng.patch.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -85,11 +85,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://downloads.sourceforge.net/sourceforge/libpng-apng/libpng-1.6.53-apng.patch.gz"
+          "value": "https://downloads.sourceforge.net/sourceforge/libpng-apng/libpng-1.6.58-apng.patch.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "libpng-1.6.53-apng.patch.gz"
+          "value": "libpng-1.6.58-apng.patch.gz"
         }
       ],
       "type": "file"
@@ -118,20 +118,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "1.6.53-1"
+          "value": "1.6.58-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "f2d6a0033cc84aae4eb26ddffcbe22b02d4ab2f379426c2dc609a8c96279e4ed"
+          "value": "87c8da0bf4010e10b6c5331ff8d5421d84d3b72754905876e4e387596dcfebc2"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "bc481065de806a33b74558ade1da881539b2461ca35fced6790e977ae6067d36"
+          "value": "3ae60e7d40dfd71c58d7c4b136b4b5faa7cad82ce9c47bd87466dd3a2e487e40"
         }
       ],
-      "purl": "pkg:rpm/libpng@1.6.53-1",
+      "purl": "pkg:rpm/libpng@1.6.58-1",
       "type": "library",
-      "version": "1.6.53-1"
+      "version": "1.6.58-1"
     },
     "tools": [
       {

@@ -17,7 +17,7 @@
       "pkgconfig(libpng16)"
     ],
     "Requires": [
-      "libpng = 1.6.53-1"
+      "libpng = 1.6.58-1"
     ]
   },
   "generator": {
@@ -26,7 +26,7 @@
     "version": "4.0"
   },
   "identifiers": {
-    "purl_rpm": "pkg:rpm/libpng@1.6.53-1"
+    "purl_rpm": "pkg:rpm/libpng@1.6.58-1"
   },
   "language_ecosystems": {
     "pypi": {
@@ -37,12 +37,12 @@
   },
   "last_diff_summary": {
     "has_changes": true,
-    "sources_added": 0,
+    "sources_added": 2,
     "sources_changed_same_name": 0,
-    "sources_removed": 0,
+    "sources_removed": 2,
     "spec_changed": true
   },
-  "lock_sha256": "bc481065de806a33b74558ade1da881539b2461ca35fced6790e977ae6067d36",
+  "lock_sha256": "3ae60e7d40dfd71c58d7c4b136b4b5faa7cad82ce9c47bd87466dd3a2e487e40",
   "metadata_format": 2,
   "package_dir": "libpng",
   "package_dir_policy": "spec-basename",
@@ -64,28 +64,28 @@
   "sources": {
     "items": [
       {
-        "dst_name": "libpng-1.6.53.tar.xz",
-        "gost12": "c567395a2b05ea47e56f09bc5c6e164590fc4ded835e03ffdf10c920af4708c7",
+        "dst_name": "libpng-1.6.58.tar.xz",
+        "gost12": "01ce5f68e9979bca2de018129d400b2943c5eadb2192b83f28701457aaccebe0",
         "index": 0,
         "kind": "Source",
-        "pool_path": "libpng-1.6.53.tar.xz",
-        "remote_url": "https://downloads.sourceforge.net/libpng/libpng-1.6.53.tar.xz",
-        "sha256": "1d3fb8ccc2932d04aa3663e22ef5ef490244370f4e568d7850165068778d98d4",
-        "size": 1063432,
-        "token": "https://downloads.sourceforge.net/libpng/libpng-1.6.53.tar.xz",
-        "wanted": "libpng-1.6.53.tar.xz"
+        "pool_path": "libpng-1.6.58.tar.xz",
+        "remote_url": "https://downloads.sourceforge.net/libpng/libpng-1.6.58.tar.xz",
+        "sha256": "28eb403f51f0f7405249132cecfe82ea5c0ef97f1b32c5a65828814ae0d34775",
+        "size": 1070096,
+        "token": "https://downloads.sourceforge.net/libpng/libpng-1.6.58.tar.xz",
+        "wanted": "libpng-1.6.58.tar.xz"
       },
       {
-        "dst_name": "libpng-1.6.53-apng.patch.gz",
-        "gost12": "6dbe752892429e3546234c07b84ed549711d0063cc95d9a2fe13364589b064d9",
+        "dst_name": "libpng-1.6.58-apng.patch.gz",
+        "gost12": "d05d0949f5472653daafd92fcfc813a31c17c7c81af40de70fa9bd7194e64889",
         "index": 0,
         "kind": "Patch",
-        "pool_path": "libpng-1.6.53-apng.patch.gz",
-        "remote_url": "https://downloads.sourceforge.net/sourceforge/libpng-apng/libpng-1.6.53-apng.patch.gz",
-        "sha256": "452a1a290bd0cf18737fad0057dc17b7fdf10a73eda2d6d4f31ba04fda25ef2c",
-        "size": 10692,
-        "token": "https://downloads.sourceforge.net/sourceforge/libpng-apng/libpng-1.6.53-apng.patch.gz",
-        "wanted": "libpng-1.6.53-apng.patch.gz"
+        "pool_path": "libpng-1.6.58-apng.patch.gz",
+        "remote_url": "https://downloads.sourceforge.net/sourceforge/libpng-apng/libpng-1.6.58-apng.patch.gz",
+        "sha256": "eee7dea22ed502868017971c86c63c4ed1e6085de0baebfdcc3d3322f00f3eb0",
+        "size": 10671,
+        "token": "https://downloads.sourceforge.net/sourceforge/libpng-apng/libpng-1.6.58-apng.patch.gz",
+        "wanted": "libpng-1.6.58-apng.patch.gz"
       }
     ],
     "patches_total": 1,
@@ -94,16 +94,16 @@
   },
   "spec": {
     "epoch": null,
-    "evr": "1.6.53-1",
-    "gost12": "bb3c740e8942d9818410d9958a6a5c58b61347bc06bcb0c66a55f47378ace0b1",
+    "evr": "1.6.58-1",
+    "gost12": "8fec752f72b3399538cb0ed4765f7d130636a136caa75f7c96f2ff081df0792b",
     "license": "Libpng",
     "name_tag": "libpng",
-    "preprocessed_sha256": "2be36f90170f9b2cf20987231bc1c2deaf12cb64540bdc0b80d3ff30559e1df8",
+    "preprocessed_sha256": "9507e36f95c4054a2462772df0b9c651b9cc093e83f417d46a9ce3e854ddd505",
     "release": "1",
-    "sha256": "f2d6a0033cc84aae4eb26ddffcbe22b02d4ab2f379426c2dc609a8c96279e4ed",
+    "sha256": "87c8da0bf4010e10b6c5331ff8d5421d84d3b72754905876e4e387596dcfebc2",
     "summary": "Library for working with PNG images",
     "url": "https://github.com/pnggroup/libpng",
-    "version": "1.6.53"
+    "version": "1.6.58"
   },
   "upstream_hints": {
     "github": [
