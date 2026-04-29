@@ -6,7 +6,7 @@ Release:        1%{?dist}
 Summary:        Library for working with PNG images
 Summary(ru):    Библиотека для работы с PNG-изображениями
 License:        Libpng
-URL:            http://www.libpng.org/
+URL:            https://github.com/pnggroup/libpng
 Source0:        https://downloads.sourceforge.net/libpng/%{name}-%{version}.tar.xz
 Patch0:         https://downloads.sourceforge.net/sourceforge/libpng-apng/libpng-%{version}-apng.patch.gz
 
