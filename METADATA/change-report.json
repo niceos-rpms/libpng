@@ -1,11 +1,6 @@
 {
   "actions": [
     "source_added:libpng-1.6.58.tar.xz",
-    "source_added:libpng-1.6.58-apng.patch.gz",
-    "orphan_moved:libpng-1.6.53-apng.patch.gz",
-    "sources_sha256_written",
-    "sources_gost_written",
-    "lock_written",
     "metadata_written"
   ],
   "diff": {
@@ -17,9 +12,9 @@
         "old": null
       },
       "evr": {
-        "changed": true,
+        "changed": false,
         "new": "1.6.58-1",
-        "old": "1.6.53-1"
+        "old": "1.6.58-1"
       },
       "name": {
         "changed": false,
@@ -32,33 +27,30 @@
         "old": "1"
       },
       "version": {
-        "changed": true,
+        "changed": false,
         "new": "1.6.58",
-        "old": "1.6.53"
+        "old": "1.6.58"
       }
     },
     "sources": {
-      "added": [
-        "libpng-1.6.58-apng.patch.gz",
-        "libpng-1.6.58.tar.xz"
-      ],
+      "added": [],
       "changed_same_name": [],
       "kind_or_index_changed": [],
       "new_total": 2,
       "old_total": 2,
-      "removed": [
-        "libpng-1.6.53-apng.patch.gz",
-        "libpng-1.6.53.tar.xz"
-      ],
-      "unchanged": []
+      "removed": [],
+      "unchanged": [
+        "libpng-1.6.58-apng.patch.gz",
+        "libpng-1.6.58.tar.xz"
+      ]
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": true,
+      "changed_vs_lock": false,
       "dst_sha256": "87c8da0bf4010e10b6c5331ff8d5421d84d3b72754905876e4e387596dcfebc2",
       "exists_in_core": true,
       "new_sha256": "87c8da0bf4010e10b6c5331ff8d5421d84d3b72754905876e4e387596dcfebc2",
-      "old_lock_sha256": "f2d6a0033cc84aae4eb26ddffcbe22b02d4ab2f379426c2dc609a8c96279e4ed"
+      "old_lock_sha256": "87c8da0bf4010e10b6c5331ff8d5421d84d3b72754905876e4e387596dcfebc2"
     },
     "spec_file": "libpng.spec",
     "status": "existing"
@@ -71,5 +63,5 @@
   },
   "mode": "update",
   "package": "libpng",
-  "run_id": "20260429T173727Z"
+  "run_id": "20260429T173750Z"
 }
