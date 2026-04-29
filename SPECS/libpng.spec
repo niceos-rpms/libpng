@@ -1,7 +1,7 @@
 %bcond_with     32bit
 
 Name:           libpng
-Version:        1.6.53
+Version:        1.6.56
 Release:        1%{?dist}
 Summary:        Library for working with PNG images
 Summary(ru):    Библиотека для работы с PNG-изображениями
@@ -99,5 +99,10 @@ make %{?_smp_mflags} -k check
 %endif
 
 %changelog
+* Wed Apr 29 2026 NiceOS Team <support@niceos.ru> - 1.6.56-1
+- EN: Update to upstream version 1.6.56.
+- RU: Обновление до upstream-версии 1.6.56.
+
+
 * Fri Jan 09 2026 NiceOS Team <niceos@ncsgp.ru> - 1.6.53-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
