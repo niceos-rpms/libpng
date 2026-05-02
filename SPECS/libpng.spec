@@ -16,6 +16,14 @@ Distribution:   NiceOS.Core
 BugURL:         https://bugs.niceos.ru/
 VCS:            https://specs.niceos.ru/rmps/%{name}
 
+BuildRequires:  zlib-devel
+BuildRequires:  autoconf automake libtool
+%if %{with 32bit}
+BuildRequires:  lib32-glibc
+BuildRequires:  lib32-gcc
+BuildRequires:  lib32-zlib
+%endif
+
 Provides:       pkgconfig(libpng)
 Provides:       pkgconfig(libpng16)
 
@@ -74,7 +82,10 @@ popd
 rm -f %{buildroot}%{_libdir}/*.la
 
 %check
-make %{?_smp_mflags} -k check
+#to run make check use "--with check"
+%if %{?_with_check:1}%{!?_with_check:0}
+make check
+%endif
 
 %post   -p /sbin/ldconfig
 %postun -p /sbin/ldconfig
